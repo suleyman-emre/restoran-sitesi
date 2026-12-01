@@ -1,0 +1,178 @@
+/* TEMA DEĞİŞİKLİĞİ: Sitenin renklerini yeşilden krem ve soluk kırmızıya çevirdim. Üst menü, kartlar, fiyatlar ve alt bilgi renkleri değişti. */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Georgia, serif;
+  margin: 0;
+  background: #fdf6ee;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+.ust {
+  background: #9c3b3b;
+  position: sticky;
+  top: 0;
+}
+
+.ust-ic {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.logo {
+  margin: 0;
+  color: white;
+  font-size: 26px;
+}
+
+nav a {
+  color: #fdf1ec;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover { color: #ffd966; }
+
+.giris {
+  background: #f6e1da;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+/* DEĞİŞİKLİK 1 - BAŞLIK: Başlığın rengini soluk kırmızıdan koyu bordoya (#6b1d1d), boyutunu 38px'ten 46px'e çıkardım */
+.baslik {
+  color: #6b1d1d;
+  font-size: 46px;
+  margin: 0 0 10px;
+}
+
+/* DEĞİŞİKLİK 2 - CÜMLE: Cümlenin rengini griden koyu kahverengiye (#5c2e2e), boyutunu 18px'ten 22px'e çıkardım */
+.cumle {
+  color: #5c2e2e;
+  font-size: 22px;
+}
+
+/* DEĞİŞİKLİK 3 - BUTON: Butonun rengini turuncuya (#d9822b), yazı boyutunu 16px'ten 20px'e çıkardım */
+.buton {
+  display: inline-block;
+  background: #d9822b;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  font-size: 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Fareyle üstüne gelince buton rengi koyulaşsın diye hover rengini de değiştirdim */
+.buton:hover { background: #b8691c; }
+
+.bolum {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.bolum-baslik {
+  color: #9c3b3b;
+  text-align: center;
+  border-bottom: 2px solid #e6b8ae;
+  padding-bottom: 8px;
+}
+
+.aciklama {
+  text-align: center;
+  color: #4a4a4a;
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+.kartlar {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.kart {
+  flex: 1;
+  min-width: 240px;
+  background: white;
+  border: 2px solid #e6b8ae;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.kart h3 { color: #9c3b3b; margin-top: 0; }
+
+.kart ul { list-style: none; padding: 0; margin: 0; }
+
+.kart li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ddd;
+}
+
+.fiyat { color: #c0504d; font-weight: bold; }
+
+.hakkimizda { text-align: center; }
+
+.sayilar {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.buyuk {
+  display: block;
+  font-size: 32px;
+  color: #c0504d;
+  font-weight: bold;
+}
+
+.form {
+  max-width: 420px;
+  margin: 25px auto 0;
+  background: white;
+  border: 2px solid #e6b8ae;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.form label { display: block; margin-top: 10px; font-weight: bold; }
+
+.form input {
+  width: 100%;
+  padding: 9px;
+  margin-top: 4px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.form .buton { margin-top: 18px; width: 100%; }
+
+.alt {
+  background: #9c3b3b;
+  color: #fdf1ec;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+.alt p { margin: 4px 0; }
+
+@media (max-width: 600px) {
+  .ust-ic { flex-direction: column; gap: 8px; }
+  nav a { margin: 0 8px; }
+  .baslik { font-size: 28px; }
+}
