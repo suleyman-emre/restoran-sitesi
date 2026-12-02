@@ -170,6 +170,20 @@ nav a:hover { color: #ffd966; }
 }
 
 .alt p { margin: 4px 0; }
+.giris {
+  background-image: linear-gradient(rgba(246,225,218,0.8), rgba(246,225,218,0.8)), url('gorsel/r.jpg');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 90px 20px;
+}
+.kart-resim {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
 
 @media (max-width: 600px) {
   .ust-ic { flex-direction: column; gap: 8px; }
